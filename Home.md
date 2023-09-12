@@ -6,7 +6,7 @@
 
 ***
 
-###Section 1
+##Section 1
 
 Here are the Learning Logs from the DSF Fall 2023 Program
 
