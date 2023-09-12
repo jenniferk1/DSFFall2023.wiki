@@ -5,6 +5,9 @@
 ''' ![text](URL address) <- adding image '''
 
 ***
+
+###Section 1
+
 Here are the Learning Logs from the DSF Fall 2023 Program
 
 This is a **weekly log** so there is an entry  _every week_.
@@ -17,6 +20,9 @@ This is a **weekly log** so there is an entry  _every week_.
 1. Item number 2
 
 ***
+###Section 2
+
+Personal Picture
 ![Bootsy](https://github.com/jenniferk1/DSFFall2023/blob/main/images/Bootsy.jpg?raw=true)
 ***
 Updated 09/12/2023
