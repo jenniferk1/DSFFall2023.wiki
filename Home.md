@@ -17,6 +17,7 @@ This is a **weekly log** so there is an entry  _every week_.
 1. Item number 2
 
 ***
-
+![Bootsy](https://github.com/jenniferk1/DSFFall2023/blob/main/images/Bootsy.jpg?raw=true)
+***
 Updated 09/12/2023
 
