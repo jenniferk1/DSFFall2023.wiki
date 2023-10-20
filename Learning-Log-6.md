@@ -1,0 +1,13 @@
+[Rose:](https://github.com/jenniferk1/DSFFall2023/wiki/Learning-Log-3#rose) The highlight from the previous FOSS session, such as something you found particularly interesting. This could also be something you're excited to implement now.
+
+Repeatability and replication of code is important if you want collaborators to be able to replicate your results. I am familiar with other scientists being able to replicate your results but haven't had to share code with anyone yet. Since I have worked with R and SAS up until this point, my exposure to problems with reproducibility is getting slightly different results between R and SAS. Whenever I have shared code with other SAS users, it usually works. The differences seem to be minor variations in coding rather than something with the environment. Perhaps it's most other students use the SAS OnDemand which is a web-based application. SAS also doesn't usually require you to download packages like R does in order for things to run. SAS also has a ton of documentation online where you can easily look up how to code something so most people use this documentation (in my experience). 
+ 
+[Bud:](https://github.com/jenniferk1/DSFFall2023/wiki/Learning-Log-3#bud) Something that you are looking forward to digging into deeper. This could also include ideas on how to apply concepts to your research in the future.
+
+I think this would be an issue the more I use R since R is free and there is less documentation on it so there aren't as many standardized ways to do things like there would be in SAS. You also have to install and download libraries in R. I'd also like to learn Python and become more familiar with working in a terminal so it looks like it will be an issue there as well.
+
+[Thorn:](https://github.com/jenniferk1/DSFFall2023/wiki/Learning-Log-3#thorn) Something that was challenging that could be worked on, such as anything that wasn't 100% clear and could be elaborated on. Any sticking points should be addressed here. I have come across some issues 
+
+I really liked being able to go through all the steps of setting up an environment. I've never had to do this before and now I'm able to appreciate the complexity behind it. I would like to learn how to automate things in R also. 
+
+[Additional thought](https://github.com/jenniferk1/DSFFall2023/wiki/Learning-Log-3#additional-thought) Write anything that you think would be important for YOU later on.
